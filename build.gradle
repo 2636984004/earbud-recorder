@@ -1,0 +1,18 @@
+plugins { id 'com.android.application' version '8.10.1' }
+android {
+  namespace 'org.local.btrecord.next'
+  compileSdk 36
+  buildToolsVersion '36.0.0'
+  defaultConfig {
+    applicationId 'org.local.btrecord.next'
+    minSdk 29
+    targetSdk 35
+    versionCode 6
+    versionName '1.5-flower'
+  }
+  sourceSets { main { manifest.srcFile 'AndroidManifest.xml'; java.srcDirs = ['src/org'] } }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+}
+dependencies { implementation 'com.google.android.gms:play-services-auth:22.0.0' }
+
+
